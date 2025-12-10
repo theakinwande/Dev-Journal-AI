@@ -1,0 +1,5 @@
+{
+  "name": "Dev Journal AI",
+  "description": "A smart coding journal that organizes notes, detects bugs, and links related concepts using Gemini AI.",
+  "requestFramePermissions": []
+}
